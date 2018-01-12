@@ -9,7 +9,7 @@ Selenium team maintains a repository of Selenium stand-alone servers bundled wit
 2. Once service is running (normally on port 4444), tests will run (inside a container).
 3. Once tests are finished `wdio` will report back results.
 
-## Who do I configure that?
+## How do I configure that?
 Assuming you have already setup `wdio.conf.js`, all you need to do is add docker configuration.
 
 Example:
@@ -58,8 +58,8 @@ Important parts above are `host`, `services`, `dockerOptions`.
 - `host` - points to a Selenium running inside a container.
 - `service` - here we specify that we want to use `docker` service (this project).
 - `dockerOptions` - is what makes whole thing work :)
-  -- `image` - selenium-docker image for Chrome (service will "pull" it from DockerHUB)
-  -- `healthCheck` - here we specify URL of a Selenium server running inside a Docker container.
-  -- `options` - these are used to configure how Docker image is going to run
-    --- `p` - docker command used to map internal port of the service (running inside a container) to an outside port (on localhost). So what that means is that internally Selenium runs on port `4444` and we want to map it to the same port when accessing outside of the container.
-    --- `shmSize` - this is a recommended setting for this particular image. It configures shared memory needed to run Chrome browser. 
+  - `image` - selenium-docker image for Chrome (service will "pull" it from DockerHUB)
+  - `healthCheck` - here we specify URL of a Selenium server running inside a Docker container.
+  - `options` - these are used to configure how Docker image is going to run
+    - `p` - docker command used to map internal port of the service (running inside a container) to an outside port (on localhost). So what that means is that internally Selenium runs on port `4444` and we want to map it to the same port when accessing outside of the container.
+    - `shmSize` - this is a recommended setting for this particular image. It configures shared memory needed to run Chrome browser. 
