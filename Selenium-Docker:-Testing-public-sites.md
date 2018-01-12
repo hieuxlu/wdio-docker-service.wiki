@@ -6,7 +6,7 @@ Selenium team maintains a repository of Selenium stand-alone servers bundled wit
 
 ## Test process flow explained
 1. `wdio-docker-service` will start a Selenium Docker image of your choice (ex. `selenium/standalone-chrome`).
-2. Once service is running (normally on port 4444), tests will run (inside a container).
+2. Once service is running (normally on port `4444`), tests will run (inside a container).
 3. Once tests are finished `wdio` will report back results.
 
 ## How do I configure that?
