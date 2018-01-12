@@ -41,7 +41,7 @@ exports.config = {
         ui: 'bdd'
     },
 
-    services: ['docker],
+    services: ['docker'],
     dockerLogs: './',
     dockerOptions: {
         image: 'selenium/standalone-chrome',
