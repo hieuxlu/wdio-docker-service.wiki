@@ -1,5 +1,5 @@
 ## Use Case
-As a developer I would like to run functional tests against my local application (running on localhost) and use docker selenium as my testing environment.
+As a developer I would like to run functional tests against my local application (running on localhost) and use docker-selenium as my testing environment.
 
 ## How is this different from running tests against a public site? ([link](https://github.com/stsvilik/wdio-docker-service/wiki/Selenium-Docker:-Testing-public-sites))
 Great question! Well, it just happens that when docker container is running it has its own `localhost` which is relative to its container and has no awareness of `localhost` running on the host OS. This is a problem since now you can not instruct selenium to browse to `localhost` (i.e. `browser.open("http://localhost:8000");`). How do we solve this problem? Answer is simple - we use docker option `--add-host` to map a hostname that would point to our machine IP. Basically we create an alias in the docker that would translate some hostname to IP address of our machine.
