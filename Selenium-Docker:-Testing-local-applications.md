@@ -16,8 +16,34 @@ In our configuration we want to use `baseUrl` pointing to a domain name understo
 Example:
 ```javascript
 //wdio.conf.js
-{
+exports.config = {
+    host: 'localhost',
+    specs: [
+        './test/*.js'
+    ],
+
+    capabilities: [{
+        browserName: 'chrome'
+    }],
+
+    debug: false,
+    sync: true,
+    logLevel: 'verbose',
+    coloredLogs: true,
+
     baseUrl: 'http://dockerhost:8000',
+
+    waitforTimeout: 10000,
+    connectionRetryTimeout: 90000,
+    connectionRetryCount: 3,
+
+    framework: 'mocha',
+    mochaOpts: {
+        ui: 'bdd'
+    },
+
+    services: ['docker'],
+    dockerLogs: './',
     dockerOptions: {
         image: 'selenium/standalone-chrome',
         healthCheck: 'http://localhost:4444',
@@ -27,7 +53,7 @@ Example:
             shmSize: '2g'
         }
     }
-}
+};
 ```
 
 Important parts above are `baseUrl`, `addHost`.
