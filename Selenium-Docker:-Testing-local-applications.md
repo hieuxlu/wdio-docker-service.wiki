@@ -15,14 +15,17 @@ In our configuration we want to use `baseUrl` pointing to a domain name understo
 
 Example:
 ```javascript
-baseUrl: 'http://dockerhost:8000',
-dockerOptions: {
-    image: 'selenium/standalone-chrome',
-    healthCheck: 'http://localhost:4444',
-    options: {
-        p: ['4444:4444'],
-        addHost: ['dockerhost:192.168.1.101'],
-        shmSize: '2g'
+//wdio.conf.js
+{
+    baseUrl: 'http://dockerhost:8000',
+    dockerOptions: {
+        image: 'selenium/standalone-chrome',
+        healthCheck: 'http://localhost:4444',
+        options: {
+            p: ['4444:4444'],
+            addHost: ['dockerhost:192.168.1.101'],
+            shmSize: '2g'
+        }
     }
 }
 ```
