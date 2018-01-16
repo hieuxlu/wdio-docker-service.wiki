@@ -55,6 +55,9 @@ exports.config = {
             p: ['4444:4444', '5900:5900'],
             shmSize: '2g'
         }
+    },
+    onDockerReady: function() {
+      //run script to start VNC?
     }
 };
 ```
