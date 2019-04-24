@@ -32,8 +32,7 @@ exports.config = {
 
     debug: false,
     sync: true,
-    logLevel: 'verbose',
-    coloredLogs: true,
+    logLevel: 'debug',
 
     baseUrl: 'http://webdriver.io',
 
