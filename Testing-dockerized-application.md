@@ -28,7 +28,6 @@ exports.config = {
         browserName: 'chrome'
     }],
 
-    debug: false,
     sync: true,
     logLevel: 'debug',
 
