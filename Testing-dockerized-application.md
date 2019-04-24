@@ -30,8 +30,7 @@ exports.config = {
 
     debug: false,
     sync: true,
-    logLevel: 'verbose',
-    coloredLogs: true,
+    logLevel: 'debug',
 
     baseUrl: 'http://localhost:8080',
 
