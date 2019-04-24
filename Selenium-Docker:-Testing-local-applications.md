@@ -28,8 +28,7 @@ exports.config = {
 
     debug: false,
     sync: true,
-    logLevel: 'verbose',
-    coloredLogs: true,
+    logLevel: 'debug',
 
     baseUrl: 'http://dockerhost:8000',
 
